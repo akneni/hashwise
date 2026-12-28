@@ -5,6 +5,7 @@ This library provides a set of functions for hashing and brute forcing hashes us
 ## Source Code
 
 The source code for this project is available on GitHub. You can access it [here](https://github.com/akneni/hashwise).
+
 Hashwise is licensed under the MIT license.
 
 ## PyPi Package
